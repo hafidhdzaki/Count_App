@@ -9,10 +9,10 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.example.countapp.databinding.ActivityMainBinding
 
-// bikin variable untuk binding
-private lateinit var binding: ActivityMainBinding
-private var number = 0
 class MainActivity : AppCompatActivity() {
+    // bikin variable untuk binding
+    private lateinit var binding: ActivityMainBinding
+    private var number = 0
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
@@ -24,6 +24,7 @@ class MainActivity : AppCompatActivity() {
 
         //sekarang kita bisa akses ui element di code bloc:
         with(receiver = binding) {
+            // akses ui by id
             tvNumber.text = number.toString()
             btnCount.setOnClickListener {
                 number++

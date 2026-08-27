@@ -10,11 +10,23 @@
     android:padding="16dp"
     tools:context=".MainActivity">
 
-    <Button
-        android:id="@+id/btn_toast"
-        android:layout_width="match_parent"
+    <TextView
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/toast"/>
+        android:text="Name: Hafidh Dzaki Fardiansyah"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="NIM: 25/568374/SV/27446"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Kelas: PPPBD PL3B1\n"
+        />
 
     <TextView
         android:id="@+id/tv_number"
@@ -25,12 +37,25 @@
         android:textSize="250sp"
         android:background="@color/yellow"
         />
-
-    <Button
-        android:id="@+id/btn_count"
+    
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="@string/count"
-        />
+        android:orientation="horizontal">
+        <Button
+            android:id="@+id/btn_toast"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/toast"
+            />
 
+        <Button
+            android:id="@+id/btn_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/count"
+            />
+    </LinearLayout>
 </LinearLayout>
